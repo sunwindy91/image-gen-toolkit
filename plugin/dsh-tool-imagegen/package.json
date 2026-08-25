@@ -1,0 +1,17 @@
+{
+  "name": "@sunwindy/dsh-tool-imagegen",
+  "version": "0.1.0",
+  "description": "白小纯图像生成插件 —— 在 DSH 会话中直接调用本机生图工具（任意风格/任意规格），无需 API key",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "dependencies": {},
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

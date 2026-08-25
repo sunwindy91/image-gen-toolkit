@@ -1,0 +1,15 @@
+# 运行时产物与本地环境
+生成图片库/
+_usage/
+__pycache__/
+*.pyc
+*.log
+.env
+
+# 本地配置（如有）
+auth*.json
+config.json
+
+# 编辑器
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+# 图像生成工具插件 - Cordis bundle patch
+# 把 @sunwindy/dsh-tool-imagegen 注册为 DSH profile 的一个插件层
+- insert:
+    - id: imagegen
+      name: '@sunwindy/dsh-tool-imagegen'
